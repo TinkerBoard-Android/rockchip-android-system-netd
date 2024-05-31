@@ -31,6 +31,7 @@
 namespace android::net {
 
 // clang-format off
+const uint32_t RULE_PRIORITY_DIRECTLY_CONNECTED                   = 9999;
 constexpr int32_t RULE_PRIORITY_VPN_OVERRIDE_SYSTEM               = 10000;
 constexpr int32_t RULE_PRIORITY_VPN_OVERRIDE_OIF                  = 11000;
 constexpr int32_t RULE_PRIORITY_VPN_OUTPUT_TO_LOCAL               = 12000;
